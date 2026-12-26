@@ -62,7 +62,7 @@ class FlutterImageCompressOhos extends FlutterImageCompressPlatform {
       return null;
     }
 
-    return XFile(dstPath);
+    return FileSystemXFile(dstPath);
   }
 
   @override
